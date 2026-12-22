@@ -1,0 +1,12 @@
+{
+  "apiVersion": "playlist.grafana.app/v0alpha1",
+  "kind": "Playlist",
+  "metadata": {
+    "name": "ed-pl"
+  },
+  "spec": {
+    "interval": "5m",
+    "items": [],
+    "title": "pl"
+  }
+}

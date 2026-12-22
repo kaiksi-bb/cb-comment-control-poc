@@ -1,0 +1,10 @@
+{
+  "kind": "Folder",
+  "apiVersion": "folder.grafana.app/v1",
+  "metadata": {
+    "name": "dg82gs4ojgr28b"
+  },
+  "spec": {
+    "title": "dir"
+  }
+}
