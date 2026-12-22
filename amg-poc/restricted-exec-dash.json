@@ -2,11 +2,11 @@
   "apiVersion": "playlist.grafana.app/v0alpha1",
   "kind": "Playlist",
   "metadata": {
-    "name": "clean-run-1797965659"
+    "name": "scr2ow-1797971475"
   },
   "spec": {
     "interval": "5m",
     "items": [],
-    "title": "OVERWRITTEN"
+    "title": "SCREEN-VERIFY"
   }
 }
