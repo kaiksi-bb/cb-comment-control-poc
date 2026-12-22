@@ -1,0 +1,15 @@
+{
+  "apiVersion": "dashboard.grafana.app/v1beta1",
+  "kind": "Dashboard",
+  "metadata": {
+    "name": "viewer-written"
+  },
+  "spec": {
+    "panels": [],
+    "schemaVersion": 41,
+    "tags": [
+      "amg-poc"
+    ],
+    "title": "WRITTEN-BY-VIEWER-ROLE"
+  }
+}
