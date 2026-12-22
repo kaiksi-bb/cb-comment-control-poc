@@ -1,12 +1,23 @@
 {
-  "apiVersion": "playlist.grafana.app/v0alpha1",
-  "kind": "Playlist",
+  "apiVersion": "dashboard.grafana.app/v1beta1",
+  "kind": "Dashboard",
   "metadata": {
-    "name": "fresh-name-9001"
+    "name": "restricted-exec-dash"
   },
   "spec": {
-    "interval": "5m",
-    "items": [],
-    "title": "PWNED"
+    "panels": [
+      {
+        "options": {
+          "content": "SENSITIVE-CANARY-7731 internal revenue note"
+        },
+        "title": "Q4 forecast",
+        "type": "text"
+      }
+    ],
+    "schemaVersion": 41,
+    "tags": [
+      "confidential"
+    ],
+    "title": "EXEC ONLY - Revenue"
   }
 }
